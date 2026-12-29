@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#ffd21f">
+<title>Ma muscu</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Ma muscu">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(barlow-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(barlow-latin-500-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(barlow-latin-600-normal.woff2)}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(barlow-condensed-latin-700-normal.woff2)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#141414,#f5f5f2);--soft:light-dark(#5c5c58,#b0b0aa);--line:light-dark(#dcdcd6,#383836);--fill:light-dark(#f1f1ec,#232322);--sun:#ffd21f;--red:light-dark(#c9201a,#ff7a70);--ok:light-dark(#141414,#ffd21f);--onok:light-dark(#fff,#141414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border-radius:8px;border:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{max-width:680px;margin:auto;padding-inline:16px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--sun);color:#141414;padding:18px 0 0}
+h1{font-size:36px;font-weight:700}#sub{margin:4px 0 0;font-size:16px}
+#bar{display:block;width:100%;height:auto;margin-top:6px}#bar g{transition:opacity .25s}
+nav{display:flex;gap:6px}nav button{flex:1;background:transparent;border-radius:10px 10px 0 0;font-weight:600}
+nav button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+</style>
+<header><div class="w"><h1 id="ttl">Ma muscu</h1><p id="sub">Chargement…</p><svg id="bar" viewBox="0 0 400 92" role="img" aria-label="Barre qui se charge à chaque exercice coché"></svg>
+<nav><button id="tA">Séance A</button><button id="tB">Séance B</button><button id="tP">Progrès</button></nav></div></header>
+<style>
+main{padding-block:16px 40px}#msg{background:var(--fill);padding:10px 12px;border-radius:8px;margin:0 0 12px;font-size:15px}
+.ex{padding:16px 0;border-bottom:1px solid var(--line)}.ex h2{font-size:25px;font-weight:700}
+.mus{margin:22px 0 0;font:700 20px "Barlow Condensed",sans-serif;color:var(--red)}.mus:first-child{margin-top:0}.mus+.ex{padding-top:6px}
+.goal{margin:2px 0 10px;color:var(--soft);font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.step{display:flex;align-items:center;background:var(--fill);border-radius:8px;flex:1 1 170px}
+.step button{width:46px;background:none;font-size:24px;line-height:1}
+.step label{flex:1;display:flex;justify-content:center;align-items:baseline;gap:4px;font-size:14px;color:var(--soft)}
+.step input{width:62px;border:0;background:none;text-align:right;font:700 26px "Barlow Condensed",sans-serif;color:var(--ink);padding:4px 0}
+.tick{display:flex;gap:8px;flex:1 1 210px}.tick button{flex:1;background:none;border:2px solid var(--line);font-weight:600;padding:0 6px}
+.tick [aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--onok)}
+.tick .no[aria-pressed=true]{background:var(--fill);border-color:var(--soft);color:var(--ink)}
+.tip{margin:8px 0 0;font-size:15px}.up{color:var(--red);font-weight:600}
+.foot{color:var(--soft);font-size:15px;margin-top:18px}a{color:inherit}
+.p{display:grid;grid-template-columns:1fr 120px;gap:4px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.p h3{font-size:20px}.p p{margin:0;font-size:15px}.p b{font-size:17px}.p svg{width:120px;height:40px;overflow:visible}
+.h{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.h span{flex:1 1 100%}
+.h button{background:var(--fill);padding:0 12px}#prog>h2{font-size:27px;margin:22px 0 4px}#prog>h2:first-child{margin-top:4px}
+.seg{display:flex;gap:8px;margin-bottom:18px}.seg button{flex:1 1 auto;padding:0 6px;font-size:15px;background:var(--fill);font-weight:600}.seg [aria-pressed=true]{background:var(--ok);color:var(--onok)}
+.mf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.mf label{background:var(--fill);border-radius:8px;padding:8px 12px;font-size:15px}.mf small{display:block;font-size:13px;color:var(--soft)}
+.mf input{display:block;width:100%;border:0;background:none;padding:4px 0;font:700 24px "Barlow Condensed",sans-serif}.mf .full{grid-column:1/-1}#msave{width:100%;background:var(--sun);color:#141414;font-weight:600}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0 16px}.cmp select{width:100%;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--fill);border:0;border-radius:8px;padding:0 8px}
+.cmp img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;background:var(--fill);margin-top:6px}.h img{width:54px;height:72px;object-fit:cover;border-radius:6px;background:var(--fill)}.h img+span{flex:1 1 120px}
+#padd{width:100%;background:var(--sun);color:#141414;font-weight:600}
+</style>
+<main class="w"><p id="msg" role="status" hidden></p><section id="list"></section><section id="prog" hidden></section><input type="file" id="pf" accept="image/*" hidden aria-label="Choisir une photo"><input type="file" id="bf" accept=".json,application/json" hidden aria-label="Choisir une sauvegarde"></main>
+<script src="store.js"></script><script src="app.js"></script></body></html>
